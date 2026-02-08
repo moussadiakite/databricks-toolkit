@@ -1,0 +1,46 @@
+site_name: databricks-toolkit
+site_url: https://moussadiakite.github.io/databricks-toolkit
+repo_url: https://github.com/moussadiakite/databricks-toolkit
+repo_name: moussadiakite/databricks-toolkit
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Dark mode
+    - scheme: slate
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Light mode
+  features:
+    - content.code.copy
+    - navigation.sections
+    - navigation.expand
+
+nav:
+  - Home: index.md
+  - Getting Started: getting-started.md
+  - Commands:
+      - Jobs: commands/jobs.md
+      - Clusters: commands/clusters.md
+      - Notebooks: commands/notebooks.md
+  - Configuration: configuration.md
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - admonitions
+  - toc:
+      permalink: true
+
+plugins:
+  - search
